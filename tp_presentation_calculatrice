@@ -19,6 +19,7 @@ function divide(x, y) {
 }
 
 // Define available operations
+console.log("Let's start calculating!");
 console.log("hi there! Welcome to the calculator.");
 console.log("Select operation:");
 console.log("1. Add");

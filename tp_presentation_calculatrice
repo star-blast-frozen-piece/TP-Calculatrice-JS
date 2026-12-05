@@ -22,6 +22,7 @@ function divide(x, y) {
 console.log("Let's start calculating!");
 console.log("hi there! Welcome to the calculator.");
 console.log("Select operation:");
+console.log("Choose your operation!");
 console.log("1. Add");
 console.log("2. Subtract");
 console.log("3. Multiply");
